@@ -8,6 +8,7 @@ struct Account
     char name[50];
     float balance;
 };
+
 const char *filename = "account.data";
 void deposit();
 void withdraw();
